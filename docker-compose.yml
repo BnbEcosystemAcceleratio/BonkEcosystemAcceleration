@@ -1,0 +1,18 @@
+version: "3.8"
+services:
+  sdk:
+    image: node:20
+    working_dir: /app
+    volumes: [ "./packages/sdk:/app" ]
+    command: bash -lc "npm i -g pnpm && pnpm i && pnpm ts-node src/index.ts"
+    environment:
+      - PRIVATE_KEY=${PRIVATE_KEY}
+      - BSC_RPC=${BSC_RPC}
+    ports:
+      - "1234:1234"
+  agent:
+    image: python:3.11-slim
+    working_dir: /app
+    volumes: [ "./packages/agents:/app" ]
+    command: bash -lc "pip install -r requirements.txt && python alpha_agent.py --mode live --ws ws://sdk:1234"
+    depends_on: [sdk]

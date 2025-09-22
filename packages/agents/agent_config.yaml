@@ -1,0 +1,16 @@
+symbol: "ASTER/USDT"
+bar_interval: "1m"
+risk:
+  max_position_usdt: 100
+  stop_loss_pct: 0.01
+  take_profit_pct: 0.02
+features:
+  - rsi
+  - ema_cross
+  - volatility
+route:
+  type: "sdk"
+  ws_url: "ws://localhost:1234"
+agent:
+  id: "alpha-v1"
+  meta_uri: "ipfs://bafy...alpha-config"
