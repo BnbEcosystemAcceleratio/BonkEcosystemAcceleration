@@ -1,5 +1,8 @@
 # BonkEcosystemAcceleration (DeFAI + On-Chain Bounties)
 
+<img width="221" height="219" alt="BonkEcosystemAcceleratioBnbEcosystemAcceleration" src="https://github.com/user-attachments/assets/f6c291c1-9ebb-4819-9892-e0e4b4c1b342" />
+
+
 > AI trading agent + Bonk Chain bounty registry + (pluggable) Aster routing demo.  
 > **English by default. 
 
